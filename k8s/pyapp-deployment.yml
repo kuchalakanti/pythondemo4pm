@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: pyapp
-          image: kuchalakantikris/gha-pyapp:baebd25
+          image: kuchalakantikris/gha-pyapp:4a675d8
           ports:
             - containerPort: 8000
